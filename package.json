@@ -1,0 +1,8 @@
+{
+  "name": "simply-closed-tc-training",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Video training with quizzes that send learners back to the right part of the video, a Q&A assistant, and an admin view.",
+  "engines": { "node": ">=18" }
+}

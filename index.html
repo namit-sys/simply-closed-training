@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simply Closed TC Training</title>
+<meta name="claude:search" content="A training portal for transaction coordinators: pick a state, watch recorded training videos chapter by chapter, then take a quiz after each one. A wrong answer sends the learner back to the exact part of the video that explains it before a new question on the same idea. Includes a Q&amp;A chat that answers from the video transcripts or the web, and an admin view of every learner's scores. Clean white and emerald design with pink accents, like an online course or LMS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#home"><i></i>Simply Closed TC Training</a>
+  <nav class="links" id="nav"></nav>
+</div></header>
+<main id="main"><div class="center"><h2>Loading training…</h2><p class="muted" id="loadmsg">Getting the videos and questions ready.</p></div></main>
+
+<button class="chatbtn" id="chatbtn" hidden>Ask a question</button>
+<section class="chat" id="chat" hidden aria-label="Training assistant">
+  <header><b>Training assistant</b><span class="pill" id="chatstate"></span><button class="btn ghost" id="chatclose">Close</button></header>
+  <div class="msgs" id="msgs"></div>
+  <form id="chatform"><textarea id="chatq" placeholder="Ask about any training topic…" aria-label="Your question"></textarea><button class="btn em" id="chatsend">Send</button></form>
+</section>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
